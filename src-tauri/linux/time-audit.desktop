@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Time Audit
+GenericName=Time tracker
+GenericName[es]=Registro de horas
+Comment=Local time tracking and compliance
+Comment[es]=Registro local de horas por cliente y tarea
+Exec=time-audit
+Icon=time-audit
+Terminal=false
+Categories=Office;
+StartupWMClass=time-audit
